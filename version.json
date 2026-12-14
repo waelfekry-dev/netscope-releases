@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "versionCode": 2,
+  "version": "1.2.0",
+  "versionCode": 3,
   "apkUrl": "https://github.com/waelfekry-dev/netscope-releases/releases/latest/download/netscope.apk",
-  "sizeBytes": 56993859,
-  "notes": "كارت تفاصيل الشبكة والاتصال بكلمة المرور، والتحديث من جوه التطبيق.",
+  "sizeBytes": 57044451,
+  "notes": "التصميم الغامق الجديد زي نسخة الويب، وقياسات حقيقية: زمن الاستجابة، سرعة التحميل والرفع، الخدمات السبعة، IP والمزوّد، وحفظ آخر نتيجة.",
   "publishedAt": "2026-12-14"
 }
